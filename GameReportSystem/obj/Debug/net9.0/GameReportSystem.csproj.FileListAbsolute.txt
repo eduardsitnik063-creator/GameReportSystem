@@ -1,0 +1,14 @@
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\bin\Debug\net9.0\GameReportSystem.exe
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\bin\Debug\net9.0\GameReportSystem.deps.json
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\bin\Debug\net9.0\GameReportSystem.runtimeconfig.json
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\bin\Debug\net9.0\GameReportSystem.dll
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\bin\Debug\net9.0\GameReportSystem.pdb
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\obj\Debug\net9.0\GameReportSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\obj\Debug\net9.0\GameReportSystem.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\obj\Debug\net9.0\GameReportSystem.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\obj\Debug\net9.0\GameReportSystem.csproj.CoreCompileInputs.cache
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\obj\Debug\net9.0\GameReportSystem.dll
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\obj\Debug\net9.0\refint\GameReportSystem.dll
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\obj\Debug\net9.0\GameReportSystem.pdb
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\obj\Debug\net9.0\GameReportSystem.genruntimeconfig.cache
+C:\Users\Admin\RiderProjects\GameReportSystem\GameReportSystem\obj\Debug\net9.0\ref\GameReportSystem.dll
